@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+*.sqlite3
+
+# Alembic
+migrations/versions/*.pyc
+
+# OS
+.DS_Store
